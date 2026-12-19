@@ -218,7 +218,7 @@ details p{padding:0 20px 21px;color:#c6d3e0;font-size:13px;line-height:1.75;marg
 @media(max-width:700px){.screen-many .screen-button img,.screen-gears-pair.screen-many .screen-button img{height:140px}.screen-trio .screen-button img{height:190px}}
 @media(max-width:700px){.video-section{padding-block:40px 17px}.video-grid{grid-template-columns:1fr}.video-card{padding:20px}.video-frame-portrait{width:min(100%,230px);height:auto;aspect-ratio:9/16}}
 @media(max-width:700px){.download-section{padding-block:40px 50px}.download-card{grid-template-columns:1fr;gap:26px;padding:28px}.qr-panel{flex-direction:row;justify-content:flex-start;gap:20px;text-align:left}.qr-frame{flex:none;width:112px;height:112px;padding:8px}.qr-placeholder img{width:38px;height:38px}.qr-status{max-width:190px}}
-@media(max-width:700px){.ticker{width:min(calc(100% - 32px),var(--max));overflow-x:auto;scrollbar-width:none}.ticker::-webkit-scrollbar{display:none}}
+@media(max-width:700px){.ticker{display:none}}
 @media(max-width:700px){.feature-section,.journey-section,.guide-section{padding-top:40px}.guide-section{padding-bottom:17px}}
 @media(max-width:430px){h1{font-size:clamp(48px,12vw,62px)}.hero-actions{align-items:stretch}.hero-actions .button{flex:1}.hero-tags{gap:10px;font-size:9px}.journey-list{gap:8px}.journey-list li{min-height:185px;padding:20px 16px}.journey-list h3{font-size:19px}.journey-list p{font-size:12px}.feature-copy,.card-wide .feature-copy{padding:24px 23px 0}summary{flex-wrap:wrap;gap:5px;padding-right:35px}}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){
