@@ -51,8 +51,12 @@ document.querySelectorAll('.video-card').forEach(card => {
 const videoGrid = document.querySelector('.video-grid');
 const landscapeFrame = videoGrid.querySelector('.video-frame-landscape');
 if ('ResizeObserver' in window) {
+  let playerHeight = 0;
   new ResizeObserver(() => {
-    videoGrid.style.setProperty('--video-player-height', `${landscapeFrame.getBoundingClientRect().height}px`);
+    const height = Math.ceil(landscapeFrame.getBoundingClientRect().height);
+    if (height === playerHeight) return;
+    playerHeight = height;
+    videoGrid.style.setProperty('--video-player-height', `${height}px`);
   }).observe(landscapeFrame);
 }
 
@@ -81,8 +85,14 @@ if (playStoreUrl) {
 if (appPrice) document.querySelector('.download-price-value').textContent = appPrice;
 
 if ('ResizeObserver' in window) {
+  const fixedFooter = window.matchMedia('(min-width: 701px)');
+  let footerHeight = 0;
   new ResizeObserver(() => {
-    document.documentElement.style.setProperty('--footer-height', `${Math.ceil(footer.getBoundingClientRect().height)}px`);
+    if (!fixedFooter.matches) return;
+    const height = Math.ceil(footer.getBoundingClientRect().height);
+    if (height === footerHeight) return;
+    footerHeight = height;
+    document.documentElement.style.setProperty('--footer-height', `${height}px`);
   }).observe(footer);
 }
 
@@ -225,6 +235,7 @@ let slideRequest = 0;
 let carouselTimer;
 let carouselPaused = false;
 let carouselHovered = false;
+let carouselInView = true;
 
 const dotButtons = slides.map((slide, index) => {
   const dot = document.createElement('button');
@@ -251,7 +262,7 @@ function updateCarouselLabels(index) {
 
 function scheduleCarousel() {
   clearTimeout(carouselTimer);
-  if (carouselPaused || carouselHovered || document.hidden || motionPreference.matches) return;
+  if (carouselPaused || carouselHovered || !carouselInView || document.hidden || motionPreference.matches) return;
   carouselTimer = setTimeout(() => showSlide(currentSlide + 1), 5000);
 }
 
@@ -300,6 +311,12 @@ carousel.addEventListener('mouseenter', () => { carouselHovered = true; clearTim
 carousel.addEventListener('mouseleave', () => { carouselHovered = false; scheduleCarousel(); });
 document.addEventListener('visibilitychange', scheduleCarousel);
 motionPreference.addEventListener('change', scheduleCarousel);
+if ('IntersectionObserver' in window) {
+  new IntersectionObserver(([entry]) => {
+    carouselInView = entry.intersectionRatio >= 0.1;
+    scheduleCarousel();
+  }, { threshold: 0.1 }).observe(carousel);
+}
 
 let swipeStart;
 phone.addEventListener('pointerdown', event => {
