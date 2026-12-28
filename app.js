@@ -336,20 +336,3 @@ phone.addEventListener('pointercancel', () => { swipeStart = undefined; });
 updateCarouselLabels(0);
 carousel.classList.add('carousel-ready');
 scheduleCarousel();
-
-if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
-  const sections = document.querySelectorAll('.section-heading, .feature-card, .journey-list li, .guide-grid details, .video-card, .download-card');
-  const revealObserver = new IntersectionObserver((entries, observer) => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.add('is-visible');
-      observer.unobserve(entry.target);
-    });
-  }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
-
-  sections.forEach(section => {
-    section.classList.add('reveal');
-    revealObserver.observe(section);
-  });
-  document.documentElement.classList.add('motion-ready');
-}
