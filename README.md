@@ -30,8 +30,9 @@ se è vuoto compare un segnaposto localizzato. Quando la scheda Play è
 disponibile, inserire l'URL esatto e aggiungere in `assets/` un'immagine QR che
 codifichi lo stesso URL, poi impostarne il percorso in `site-config.js`.
 Finché i valori sono vuoti, badge e QR restano segnaposto non cliccabili.
-La sezione Video legge `youtubeLandscapeUrl` e `youtubePortraitUrl` dallo
-stesso file. Accetta link HTTPS YouTube `watch`, `shorts`, `live`, `embed` e
+La sezione Video legge `youtubeLandscapeUrl` e, per il tutorial, usa
+`youtubeTutorialIT` nella pagina italiana e `youtubeTutorialEN` in quella
+inglese. Accetta link HTTPS YouTube `watch`, `shorts`, `live`, `embed` e
 `youtu.be`; se un link manca o non è valido, resta visibile il segnaposto.
 Gli iframe vengono caricati solo quando i link sono configurati.
 YouTube richiede un `Referer` per gli iframe: se il sito è aperto con `file://`,

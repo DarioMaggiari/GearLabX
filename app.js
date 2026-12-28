@@ -48,18 +48,6 @@ document.querySelectorAll('.video-card').forEach(card => {
   card.querySelector('.video-placeholder').hidden = true;
 });
 
-const videoGrid = document.querySelector('.video-grid');
-const landscapeFrame = videoGrid.querySelector('.video-frame-landscape');
-if ('ResizeObserver' in window) {
-  let playerHeight = 0;
-  new ResizeObserver(() => {
-    const height = Math.ceil(landscapeFrame.getBoundingClientRect().height);
-    if (height === playerHeight) return;
-    playerHeight = height;
-    videoGrid.style.setProperty('--video-player-height', `${height}px`);
-  }).observe(landscapeFrame);
-}
-
 if (playStoreUrl) {
   const storeLink = document.querySelector('.store-link');
   storeLink.href = playStoreUrl;

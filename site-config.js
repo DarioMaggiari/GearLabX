@@ -3,5 +3,6 @@ window.GEARLAB_SITE_CONFIG = {
   playStoreQrImage: '',
   appPrice: '5.99€',
   youtubeLandscapeUrl: 'https://youtu.be/mYwRJYO4hFY',
-  youtubePortraitUrl: 'https://youtu.be/NY9e3hnGQls'
+  youtubeTutorialIT: 'https://youtu.be/zdJsP4qbnnM',
+  youtubeTutorialEN: 'https://youtu.be/lVIEwuaGQlg'
 };
