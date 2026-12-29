@@ -91,6 +91,7 @@ h1 em,h2 em{font-style:normal;color:var(--cyan)}
 .section-heading .eyebrow{margin-bottom:13px}
 h2{font-size:clamp(37px,4.2vw,60px);font-weight:900;margin:0}
 .section-heading>p{flex:1 1 45%;color:var(--muted);font-size:15px;margin-bottom:4px}
+.guide-section .section-heading>p{text-align:right}
 .feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .feature-card{--accent:var(--cyan);position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:430px;overflow:hidden;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;background:var(--panel)}
 .feature-card:hover{border-color:var(--accent)}
