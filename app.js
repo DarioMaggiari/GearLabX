@@ -1,6 +1,5 @@
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('.site-nav');
-const footer = document.querySelector('.site-footer');
 const siteConfig = window.GEARLAB_SITE_CONFIG || {};
 const playStoreUrl = siteConfig.playStoreUrl || '';
 const playStoreQrImage = siteConfig.playStoreQrImage || '';
@@ -71,18 +70,6 @@ if (playStoreUrl) {
 }
 
 if (appPrice) document.querySelector('.download-price-value').textContent = appPrice;
-
-if ('ResizeObserver' in window) {
-  const fixedFooter = window.matchMedia('(min-width: 701px)');
-  let footerHeight = 0;
-  new ResizeObserver(() => {
-    if (!fixedFooter.matches) return;
-    const height = Math.ceil(footer.getBoundingClientRect().height);
-    if (height === footerHeight) return;
-    footerHeight = height;
-    document.documentElement.style.setProperty('--footer-height', `${height}px`);
-  }).observe(footer);
-}
 
 function closeMenu() {
   navigation.classList.remove('is-open');
