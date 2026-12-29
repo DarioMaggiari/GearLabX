@@ -47,6 +47,17 @@ document.querySelectorAll('.video-card').forEach(card => {
   card.querySelector('.video-placeholder').hidden = true;
 });
 
+const videoChannelLink = document.querySelector('.video-channel-link');
+if (typeof siteConfig.youtubeChannelUrl === 'string') {
+  try {
+    const url = new URL(siteConfig.youtubeChannelUrl.trim());
+    if (url.protocol === 'https:' && /^(www\.|m\.)?youtube\.com$/.test(url.hostname)) {
+      videoChannelLink.href = url.href;
+      videoChannelLink.hidden = false;
+    }
+  } catch (error) { /* Keep the link hidden if the URL is invalid. */ }
+}
+
 if (playStoreUrl) {
   const storeLink = document.querySelector('.store-link');
   storeLink.href = playStoreUrl;

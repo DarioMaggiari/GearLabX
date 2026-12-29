@@ -30,7 +30,8 @@ se è vuoto compare un segnaposto localizzato. Quando la scheda Play è
 disponibile, inserire l'URL esatto e aggiungere in `assets/` un'immagine QR che
 codifichi lo stesso URL, poi impostarne il percorso in `site-config.js`.
 Finché i valori sono vuoti, badge e QR restano segnaposto non cliccabili.
-La sezione Video legge `youtubeLandscapeUrl` e, per il tutorial, usa
+La sezione Video legge `youtubeChannelUrl` per il link al canale,
+`youtubeLandscapeUrl` per il video promo e, per il tutorial, usa
 `youtubeTutorialIT` nella pagina italiana e `youtubeTutorialEN` in quella
 inglese. Accetta link HTTPS YouTube `watch`, `shorts`, `live`, `embed` e
 `youtu.be`; se un link manca o non è valido, resta visibile il segnaposto.
