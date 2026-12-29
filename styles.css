@@ -31,7 +31,7 @@ img{max-width:100%;display:block}
 .nav-contact span{color:var(--cyan);margin-left:8px}
 .menu-toggle{display:none}
 .hero{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:20px;padding-block:30px 12px;position:relative}
-.hero::before{content:"";position:absolute;width:570px;height:570px;border-radius:50%;right:-150px;top:10px;background:radial-gradient(circle,rgba(38,113,184,.16),transparent 69%);filter:blur(6px);pointer-events:none}
+.hero::before{content:"";position:absolute;width:570px;height:570px;border-radius:50%;right:-150px;top:10px;background:radial-gradient(circle,rgba(38,113,184,.23),transparent 69%);filter:blur(6px);pointer-events:none}
 .hero-copy{position:relative;z-index:2;padding:35px 0}
 .eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 20px;color:var(--cyan);font-size:11px;font-weight:900;letter-spacing:.22em;text-transform:uppercase}
 .eyebrow-line{width:26px;height:2px;background:var(--cyan)}
@@ -57,7 +57,7 @@ h1 em,h2 em{font-style:normal;color:var(--cyan)}
 .stage-ring::before,.stage-ring::after{content:"";position:absolute;border-radius:50%;inset:25px;border:1px dashed rgba(98,192,232,.12)}
 .stage-ring-two{width:610px;height:610px;border-color:rgba(98,192,232,.06)}
 .stage-ring-two::before,.stage-ring-two::after{display:none}
-.phone-frame{position:relative;border:8px solid #060e19;border-radius:31px;background:#060e19;box-shadow:0 18px 36px rgba(0,0,0,.3),0 0 0 1px #41637e;overflow:hidden}
+.phone-frame{position:relative;border:8px solid #060e19;border-radius:31px;background:#060e19;box-shadow:0 18px 36px rgba(0,0,0,.3),0 0 0 1px #41637e,0 45px 80px -24px rgba(98,192,232,.3);overflow:hidden}
 .phone-frame::before{content:"";position:absolute;left:50%;top:5px;transform:translateX(-50%);z-index:2;width:20%;height:8px;border-radius:0 0 9px 9px;background:#060e19}
 .hero-phone{width:250px;z-index:2;touch-action:pan-y}
 .hero-phone .carousel-image{width:100%;height:auto;opacity:0;transform:translateX(7%);transition:opacity .55s ease,transform .55s ease}
