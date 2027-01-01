@@ -106,16 +106,13 @@ h2{font-size:clamp(37px,4.2vw,60px);font-weight:900;margin:0}
 .feature-card a:hover span{transform:translate(3px,-2px)}
 .card-wide{grid-column:span 2;display:grid;grid-template-columns:1fr .68fr;min-height:360px}
 .card-wide .feature-copy{align-self:start;padding:29px 34px 0}
-.screen-button{position:relative;border:0;background:transparent;padding:0;overflow:hidden;align-self:end;justify-self:center;line-height:0;transition:transform .25s,filter .25s}
-.screen-button:hover{transform:translateY(-7px);filter:brightness(1.09)}
+.screen-button{position:relative;border:0;background:transparent;padding:0;overflow:hidden;align-self:end;justify-self:center;line-height:0;transition:transform .35s cubic-bezier(.2,.7,.2,1),filter .25s}
+.screen-button:hover{filter:brightness(1.09)}
 .screen-button img{height:260px;width:auto;max-width:none;border:5px solid #0b1628;border-radius:18px 18px 0 0;box-shadow:0 0 0 1px #467495,0 16px 30px rgba(0,0,0,.35)}
 .card-wide .screen-button img{height:340px}
 .screen-pair{position:relative;z-index:1;display:flex;justify-content:center;align-items:end;gap:10px;padding:18px 20px 0;max-height:232px;overflow:hidden}
-.screen-pair .screen-button:first-child{transform:rotate(-5deg) translateY(16px)}
-.screen-pair .screen-button:last-child{transform:rotate(6deg) translateY(16px)}
-.screen-pair .screen-button:hover{transform:translateY(0)}
 .screen-many .screen-button img{height:220px}
-.screen-trio .screen-button img{height:240px}
+.screen-trio .screen-button img{height:220px}
 .screen-gears-pair{align-self:end;max-height:320px}
 .screen-gears-pair .screen-button img{height:300px}
 .screen-gears-pair.screen-many .screen-button img{height:220px}
@@ -197,12 +194,12 @@ details p{padding:0 20px 21px;color:#c6d3e0;font-size:13px;line-height:1.75;marg
 @media(max-width:1000px){.site-header .language-switch{margin-left:auto}.menu-toggle{display:flex;flex-direction:column;justify-content:center;gap:5px;width:42px;height:42px;border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:10px}.menu-toggle span{height:2px;width:100%;border-radius:2px;background:var(--cyan)}.site-nav{display:none;position:absolute;top:76px;left:-24px;right:-24px;padding:15px 24px 20px;background:#14243a;border-bottom:1px solid var(--line);box-shadow:0 20px 25px rgba(0,0,0,.3);flex-direction:column;align-items:stretch;gap:0}.site-nav.is-open{display:flex}.site-nav a{padding:11px 6px}.nav-contact{margin-top:8px}}
 @media(max-width:900px){.hero{grid-template-columns:1fr .8fr;min-height:570px}.hero-phone{width:205px}.hero-stage{min-height:480px}.stage-label{display:none}.feature-card{min-height:420px}.card-wide{min-height:350px}.site-footer{grid-template-columns:auto 1fr}}
 @media(max-width:900px){.stage-ring{width:380px;height:380px}.stage-ring-two{width:480px;height:480px}}
-@media(max-width:900px){.screen-many .screen-button img,.screen-gears-pair.screen-many .screen-button img{height:175px}}
+@media(max-width:900px){.screen-many .screen-button img,.screen-gears-pair.screen-many .screen-button img,.screen-trio .screen-button img{height:175px}}
 @media(max-width:700px){.section-wrap,.site-header{width:min(calc(100% - 32px),var(--max))}.site-header{height:66px}.site-header .language-switch{margin-left:auto}.menu-toggle{display:flex;flex-direction:column;justify-content:center;gap:5px;width:42px;height:42px;border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:10px}.menu-toggle span{height:2px;width:100%;border-radius:2px;background:var(--cyan)}.site-nav{display:none;position:absolute;top:66px;left:-16px;right:-16px;padding:15px 16px 20px;background:#14243a;border-bottom:1px solid var(--line);box-shadow:0 20px 25px rgba(0,0,0,.3);flex-direction:column;align-items:stretch;gap:0}.site-nav.is-open{display:flex}.site-nav a{padding:11px 6px}.nav-contact{margin-top:8px}.hero{grid-template-columns:1fr;min-height:0;padding-block:55px 25px;gap:0}.hero-copy{padding:0}.hero-intro{font-size:16px}.hero-stage{min-height:420px}.hero-phone{width:175px}.section-heading{display:block}.section-heading>p{max-width:580px;margin:16px 0 0}.feature-grid,.guide-grid{grid-template-columns:1fr}.feature-card,.card-wide{grid-column:auto;min-height:390px;display:flex}.card-wide .feature-copy{align-self:auto;padding:29px 30px 0}.feature-copy{max-width:none}.feature-card p{font-size:13px}.screen-pair{max-height:170px}.screen-button img{height:210px}.screen-gears-pair{align-self:stretch;max-height:245px}.screen-gears-pair .screen-button img{height:225px}.journey-list{grid-template-columns:repeat(2,1fr)}.guide-section{padding-bottom:80px}.site-footer{width:100%;grid-template-columns:1fr;gap:7px;padding:10px 16px 12px}.site-footer p{grid-column:1;font-size:10px;line-height:1.45}.footer-links{grid-column:1;grid-row:auto;justify-content:flex-start;flex-wrap:wrap;gap:14px}}
 @media(max-width:700px){.section-heading>p{max-width:none}}
 @media(max-width:700px){.hero-tags{justify-content:center;text-align:center}.hero-stage{margin-top:32px}}
 @media(max-width:700px){.stage-ring{width:330px;height:330px}.stage-ring-two{width:420px;height:420px}}
-@media(max-width:700px){.screen-many .screen-button img,.screen-gears-pair.screen-many .screen-button img{height:140px}.screen-trio .screen-button img{height:190px}}
+@media(max-width:700px){.screen-many .screen-button img,.screen-gears-pair.screen-many .screen-button img,.screen-trio .screen-button img{height:140px}}
 @media(max-width:700px){.video-section{padding-block:30px 17px}.video-grid{grid-template-columns:1fr}.video-card{padding:20px}}
 @media(max-width:700px){.video-section .section-heading{display:flex;flex-wrap:wrap}.video-section .section-heading>div{flex-basis:100%}.video-channel-link{margin-top:12px}}
 @media(max-width:700px){.download-section{padding-block:30px 36px}.download-card{grid-template-columns:1fr;gap:26px;padding:28px}.qr-panel{flex-direction:row;justify-content:flex-start;gap:20px;text-align:left}.qr-frame{flex:none;width:112px;height:112px;padding:8px}.qr-placeholder img{width:38px;height:38px}.qr-status{max-width:190px}}
@@ -222,6 +219,7 @@ details p{padding:0 20px 21px;color:#c6d3e0;font-size:13px;line-height:1.75;marg
   .feature-card h3{transition:color .25s ease}
   .feature-card:hover h3{color:#fff}
   .screen-button img{transition:box-shadow .25s ease}
+  .screen-pair .screen-button:hover{z-index:2;transform:translateY(-12px)}
   .screen-button:hover img{box-shadow:0 0 0 1px var(--cyan),0 21px 34px rgba(0,0,0,.48)}
   .journey-list li{transition:border-color .2s ease}
   .journey-list li:hover{border-color:#4b7899}
